@@ -1,0 +1,16 @@
+build/
+*.o
+*.a
+*.so
+.cache/
+CMakeCache.txt
+CMakeFiles/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+__pycache__/
+.venv/
+*.jsonl
+results/
